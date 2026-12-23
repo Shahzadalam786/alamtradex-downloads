@@ -1,8 +1,8 @@
 {
-  "build": 107,
-  "version": "10.7",
-  "url": "https://github.com/Shahzadalam786/alamtradex-downloads/releases/download/pc-v10.7/AlamTradex_Setup_v10.7.exe",
-  "sha256": "fe3419435500383302d4fab04bc76a8be5b7a22014a7a1db5d656b5b14f77655",
-  "sizeMb": 116,
-  "notes": "Ek waqt me ek hi awaaz. Gemini ki limit khatam ho to offline awaaz aur agla AI khud jud jaata hai. Market ka samay, chhuttiyan aur world clock: band market me trade nahi. Skill Store: Excel, Tally, QuickBooks, accounting... ek click me. Licence, settings aur data waise hi."
+  "build": 108,
+  "version": "10.8",
+  "url": "https://github.com/Shahzadalam786/alamtradex-downloads/releases/download/pc-v10.8/Summu_PC_Setup_v10.8.exe",
+  "sha256": "411e08e21fa23c6036059fe8e86cdd2d01f29e9cc125976c822e8f2338f27c43",
+  "sizeMb": 116.6,
+  "notes": "App ka naam ab Summu. Khud se bolna band, Hey Summu pakka pehchanti hai, Mute button. Gold aur Bitcoin ki 2 nayi strategies 8 saal ke asli data par jaanchi. Backtest se app nahi atakti. Settings, keys aur licence waise hi."
 }
