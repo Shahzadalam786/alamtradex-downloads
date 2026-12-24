@@ -1,8 +1,8 @@
 {
-  "versionCode": 22,
-  "versionName": "2.6.0",
-  "url": "https://github.com/Shahzadalam786/alamtradex-downloads/releases/download/summu-v2.6.0/Summu-v2.6.0.apk",
-  "sha256": "baa536076ef4117d77ce462a17d2d6a695bc2d61c18711682859b45c3e8eba66",
+  "versionCode": 23,
+  "versionName": "2.7.0",
+  "url": "https://github.com/Shahzadalam786/alamtradex-downloads/releases/download/summu-v2.7.0/Summu-v2.7.0.apk",
+  "sha256": "532d0379256e2e627b81549a9424f5f685a9c06e40335bc9ce1075a076ad60db",
   "sizeMb": 142.4,
-  "notes": "Notifications, Positions & Reports, Home ke dabbe theek, analysis me BOS, CHoCH aur FVG, aur phone lock ho tab bhi Auto trade (chaho to)."
+  "notes": "Mic ki beep band, orb background me bana rehta hai, wake word behtar. MT5 ke khule trade app me, liquidity sweep, Gold me 2 aur Bitcoin me 2 trade tak, chart ke levels par Auto trade. Hermes Agent aapke PC se. Trading me risk hai."
 }
