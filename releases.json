@@ -1,0 +1,103 @@
+{
+ "phone": [
+  {
+   "v": "2.5.1",
+   "code": 21,
+   "date": "2026-12-24",
+   "notes": [
+    "Trade ki sahi jaankari: MT5 me trade lag jaye to ab \"nahi laga\" nahi bolti, aur Auto wahi trade dobara nahi lagata.",
+    "Orb ab sirf mic on hone par dikhta hai. Mic off par gayab, isliye battery bachti hai.",
+    "App band ho tab bhi \"Hey Summu\" ya \"Wake up Summu\" se mic on aur orb hazir."
+   ]
+  },
+  {
+   "v": "2.5.0",
+   "code": 20,
+   "date": "2026-12-24",
+   "notes": [
+    "Voice language: Hinglish, Hindi, English, Urdu, Bangla ya Bhojpuri chuno.",
+    "Phone ki apni Human voice, Bhojpuri voice aur offline brain (chaho to download karo).",
+    "Naya 3D World Market globe, aur app band ho tab bhi update ka notification."
+   ]
+  },
+  {
+   "v": "2.4.0",
+   "code": 19,
+   "date": "2026-12-24",
+   "notes": [
+    "Photo Studio: poster, thumbnail, logo aur story phone par hi 3D me.",
+    "3D Summu Brain, naya icon, aur Gold/Bitcoin ka bhaav usi pal.",
+    "Trading ka 34 lesson ka course andar hi."
+   ]
+  },
+  {
+   "v": "2.3.9",
+   "code": 18,
+   "date": "2026-12-24",
+   "notes": [
+    "Naya Home: 3 theme, mic ki jagah 3D orb.",
+    "Neural Voice Guardian: sirf aapki awaaz par chalti hai.",
+    "Shor me bhi \"Hey Summu\" pakadti hai."
+   ]
+  },
+  {
+   "v": "2.3.8",
+   "code": 17,
+   "date": "2026-12-23",
+   "notes": [
+    "Khud se bolna band: naam ab do baar jaancha jaata hai.",
+    "Call aane par naam batakar poochti hai: utha lu ya reject?",
+    "Do nayi strategies: Gold G5 aur Bitcoin B5."
+   ]
+  }
+ ],
+ "pc": [
+  {
+   "v": "10.12",
+   "code": 112,
+   "date": "2026-12-24",
+   "notes": [
+    "Trade ki sahi jaankari: MT5 me trade lag jaye to ab \"nahi laga\" nahi bolta, aur Auto wahi trade dobara nahi lagata.",
+    "Chhota orb ab sirf mic on hone par ya trade ki khabar par dikhta hai."
+   ]
+  },
+  {
+   "v": "10.11",
+   "code": 111,
+   "date": "2026-12-24",
+   "notes": [
+    "Voice language: Hinglish, Hindi, English, Urdu, Bangla ya Bhojpuri chuno.",
+    "PC ki apni Human voice, Bhojpuri voice aur offline brain (chaho to download karo)."
+   ]
+  },
+  {
+   "v": "10.10",
+   "code": 110,
+   "date": "2026-12-24",
+   "notes": [
+    "Studio: poster, banner, logo aur thumbnail laptop par hi 3D me.",
+    "Trading ka 34 lesson ka course, liquidity ka naksha.",
+    "Update khud download hota hai aur notification aata hai."
+   ]
+  },
+  {
+   "v": "10.9",
+   "code": 109,
+   "date": "2026-12-24",
+   "notes": [
+    "Naya Desk: Gold aur Bitcoin do 3D grah, beech me orb.",
+    "Neural Voice Guardian, aur shor me bhi \"Hey Summu\"."
+   ]
+  },
+  {
+   "v": "10.8",
+   "code": 108,
+   "date": "2026-12-23",
+   "notes": [
+    "App ka naam ab Summu. Male awaaz ka naam Zayro.",
+    "Do nayi strategies: Gold G5 aur Bitcoin B5.",
+    "Mute button, aur khud se bolna band."
+   ]
+  }
+ ]
+}
