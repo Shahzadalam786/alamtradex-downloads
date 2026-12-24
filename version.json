@@ -1,8 +1,8 @@
 {
-  "versionCode": 23,
-  "versionName": "2.7.0",
-  "url": "https://github.com/Shahzadalam786/alamtradex-downloads/releases/download/summu-v2.7.0/Summu-v2.7.0.apk",
-  "sha256": "532d0379256e2e627b81549a9424f5f685a9c06e40335bc9ce1075a076ad60db",
+  "versionCode": 24,
+  "versionName": "2.7.1",
+  "url": "https://github.com/Shahzadalam786/alamtradex-downloads/releases/download/summu-v2.7.1/Summu-v2.7.1.apk",
+  "sha256": "b8f37e2a4a8245249e60b9aeefe400cde56e595714a813ff9c5e7c08cba67966",
   "sizeMb": 142.4,
-  "notes": "Mic ki beep band, orb background me bana rehta hai, wake word behtar. MT5 ke khule trade app me, liquidity sweep, Gold me 2 aur Bitcoin me 2 trade tak, chart ke levels par Auto trade. Hermes Agent aapke PC se. Trading me risk hai."
+  "notes": "App band ho tab bhi jaagti hai: Hey Summu, Hello Summu, Wake up Summu. Settings me jaanch: app band hone par jaagne ke liye kya ON hona chahiye."
 }
