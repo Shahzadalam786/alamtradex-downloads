@@ -1,8 +1,8 @@
 {
-  "versionCode": 20,
-  "versionName": "2.5.0",
-  "url": "https://github.com/Shahzadalam786/alamtradex-downloads/releases/download/summu-v2.5.0/Summu-v2.5.0.apk",
-  "sha256": "4468545330fc9d27ef57cef7273f1211e2733805bc594db94f07ee9260c21375",
+  "versionCode": 21,
+  "versionName": "2.5.1",
+  "url": "https://github.com/Shahzadalam786/alamtradex-downloads/releases/download/summu-v2.5.1/Summu-v2.5.1.apk",
+  "sha256": "0c70cbf37762c8f2b1771794a6ef1833ca7891b062328e83db0be49771ed67ca",
   "sizeMb": 142.3,
-  "notes": "Voice language chuno: Hinglish, Hindi, English, Urdu, Bangla, Bhojpuri. Phone ki apni human voice aur offline brain (chaho to download karo): Gemini ki limit khatam ho tab bhi baat. Summu hamesha female, Zayro hamesha male andaaz me. Home par naya 3D World Market. Update ka notification theek. Licence, keys aur settings waise hi."
+  "notes": "Trade ki sahi jaankari: MT5 me trade lag jaye to ab 'nahi laga' nahi bolti, aur Auto wahi trade dobara nahi lagata. Orb ab sirf mic ON hone par dikhta hai, mic OFF par gayab: battery ki bachat. App band ho tab bhi Hey Summu / Wake up Summu bolo: mic ON aur orb aa jayega. Licence, keys aur settings waise hi."
 }
