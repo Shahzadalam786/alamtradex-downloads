@@ -1,8 +1,8 @@
 {
-  "build": 111,
-  "version": "10.11",
-  "url": "https://github.com/Shahzadalam786/alamtradex-downloads/releases/download/pc-v10.11/Summu_PC_Setup_v10.11.exe",
-  "sha256": "753729b53e446c5bc47bda5ab80bfc21ef3a1dc09d9b87782b39020bc1ce7249",
+  "build": 112,
+  "version": "10.12",
+  "url": "https://github.com/Shahzadalam786/alamtradex-downloads/releases/download/pc-v10.12/Summu_PC_Setup_v10.12.exe",
+  "sha256": "07e2e3bb270ddc32d7517cb67eb7f2ded1dc6f342d44b48949768422396e559d",
   "sizeMb": 166.3,
-  "notes": "Voice language chuno: Hinglish, Hindi, English, Urdu, Bangla, Bhojpuri. PC ki apni human voice aur offline brain (chaho to download karo): Gemini ki limit khatam ho tab bhi baat. Summu hamesha female, Zayro hamesha male andaaz me. Setup button aur awaaz ki raftaar theek. Licence, keys aur settings waise hi."
+  "notes": "Trade ki sahi jaankari: MT5 me trade lag jaye to ab 'nahi laga' nahi bolta, aur Auto wahi trade dobara nahi lagata. Chhota orb ab sirf mic ON hone par ya trade ki khabar par dikhta hai. Licence, keys aur settings waise hi."
 }
