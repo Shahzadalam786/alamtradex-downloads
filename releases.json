@@ -1,6 +1,19 @@
 {
  "phone": [
   {
+   "v": "2.7.0",
+   "code": 23,
+   "date": "2026-12-24",
+   "notes": [
+    "Mic par ab koi beep nahi: Summu apne kaan se sunti hai. App background me ho to mic aur orb bane rehte hain, 30 minute ki khamoshi tak.",
+    "\"Hey Summu\" aur \"Wake up Summu\" ab dheemi awaaz me aur door se bhi. Settings me apni awaaz ki jaanch bhi kar sakte ho.",
+    "Open trades ka dabba ab MT5 ke Trade page ke khule trade dikhata hai.",
+    "Home ke chart par jo entry, SL aur target dikhta hai, Auto ab usi par trade lagata hai. Gold me 2 aur Bitcoin me 2 tak.",
+    "Naya: liquidity sweep ki reading, entry, SL aur target ke saath.",
+    "Hermes Agent: ek code se apne PC ke Hermes se jodo aur use lambe kaam do."
+   ]
+  },
+  {
    "v": "2.6.0",
    "code": 22,
    "date": "2026-12-24",
@@ -64,6 +77,17 @@
   }
  ],
  "pc": [
+  {
+   "v": "10.14",
+   "code": 114,
+   "date": "2026-12-24",
+   "notes": [
+    "Hermes Agent ab app ke andar se: install, connect, AI key, aur phone ke liye ek code. Kaam aane par khud chalu, khaali ho to khud band.",
+    "Naya: liquidity sweep ki reading, entry, SL aur target ke saath.",
+    "Gold me zyada se zyada 2 aur Bitcoin me zyada se zyada 2 trade, tabhi jab setup bane.",
+    "Mic ki beep hata di, aur mic ab 30 minute ki khamoshi tak ON rehta hai (pehle 2 minute). Setup page laptop ki screen par saaf."
+   ]
+  },
   {
    "v": "10.13",
    "code": 113,
