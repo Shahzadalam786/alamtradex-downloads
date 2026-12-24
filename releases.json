@@ -1,6 +1,17 @@
 {
  "phone": [
   {
+   "v": "2.7.1",
+   "code": 24,
+   "date": "2026-12-24",
+   "notes": [
+    "App band ho tab bhi jaagti hai: phone Summu ko band kar de to wo khud wapas sunna shuru karti hai. \"Hey Summu\", \"Hello Summu\" aur \"Wake up Summu\", teeno se.",
+    "Chup baithi baat-cheet me bhi naam lete hi turant jawab, internet judne ka intezaar nahi.",
+    "Settings > Hey Summu me naya hissa: app band hone par jaagne ke liye kya ON hona chahiye, seedhe button ke saath, aur pichhli baar kya hua.",
+    "Notification ka \"Band karo\" ab \"Hey Summu OFF\" hai, aur galti se dab jaye to ek tap me wapas ON."
+   ]
+  },
+  {
    "v": "2.7.0",
    "code": 23,
    "date": "2026-12-24",
