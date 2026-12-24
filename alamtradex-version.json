@@ -1,8 +1,8 @@
 {
-  "build": 112,
-  "version": "10.12",
-  "url": "https://github.com/Shahzadalam786/alamtradex-downloads/releases/download/pc-v10.12/Summu_PC_Setup_v10.12.exe",
-  "sha256": "07e2e3bb270ddc32d7517cb67eb7f2ded1dc6f342d44b48949768422396e559d",
+  "build": 113,
+  "version": "10.13",
+  "url": "https://github.com/Shahzadalam786/alamtradex-downloads/releases/download/pc-v10.13/Summu_PC_Setup_v10.13.exe",
+  "sha256": "bc6be532b6df4fd9cceba580edd61fcc613ce5ad117d3068b96874492c3e0a23",
   "sizeMb": 166.3,
-  "notes": "Trade ki sahi jaankari: MT5 me trade lag jaye to ab 'nahi laga' nahi bolta, aur Auto wahi trade dobara nahi lagata. Chhota orb ab sirf mic ON hone par ya trade ki khabar par dikhta hai. Licence, keys aur settings waise hi."
+  "notes": "Notifications (ghanti), analysis me BOS, CHoCH aur FVG, orb apni sahi jagah par, aur kamzor internet par bhi update ka download poora hota hai."
 }
