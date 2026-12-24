@@ -1,6 +1,18 @@
 {
  "phone": [
   {
+   "v": "2.6.0",
+   "code": 22,
+   "date": "2026-12-24",
+   "notes": [
+    "Notifications: naye update, trade ke sandesh aur baaki soochna ek jagah (Home par ghanti).",
+    "Home ke dabbe theek: Open trade, Signal aur Next for you ab MT5 aur aapke analysis ke saath chalte hain.",
+    "Positions & Reports: MT5 ke khule trade, unka profit/loss, balance, equity, pending orders aur band trades ki report app ke andar.",
+    "Analysis ab structure (HH, HL, LH, LL) ke saath SMC bhi dekhta hai: BOS, CHoCH aur FVG. Dono me setup bane to do trade, usse zyada kabhi nahi.",
+    "Trade while locked (chaho to): phone lock ho tab bhi Auto trade MT5 me lag sakta hai."
+   ]
+  },
+  {
    "v": "2.5.1",
    "code": 21,
    "date": "2026-12-24",
@@ -52,6 +64,17 @@
   }
  ],
  "pc": [
+  {
+   "v": "10.13",
+   "code": 113,
+   "date": "2026-12-24",
+   "notes": [
+    "Notifications: naye update, trade ke sandesh aur baaki soochna ek jagah (upar ghanti).",
+    "Analysis ab structure ke saath SMC bhi dekhta hai: BOS, CHoCH aur FVG. Dono me setup bane to do trade, usse zyada kabhi nahi.",
+    "Orb ab apni sahi jagah par: mic ki button ke andar, kisi likhawat ya button ke upar nahi. Update ki patti bhi kuchh nahi dhakti.",
+    "Kamzor internet par update ka download khud dobara koshish karta hai aur wahin se aage badhta hai."
+   ]
+  },
   {
    "v": "10.12",
    "code": 112,
