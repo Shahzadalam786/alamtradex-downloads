@@ -1,6 +1,16 @@
 {
  "phone": [
   {
+   "v": "2.7.2",
+   "code": 25,
+   "date": "2026-12-24",
+   "notes": [
+    "Update theek: ab ek hi baar download hota hai. Download ke beech me Update dabao to wahi aage badhta hai, dobara shuru nahi hota.",
+    "Net toot jaye to download khud wahin se aage badhta hai.",
+    "\"Hey Summu\": Phone control OFF ho tab bhi, phone unlock hote hi Summu khud sunne lagti hai."
+   ]
+  },
+  {
    "v": "2.7.1",
    "code": 24,
    "date": "2026-12-24",
