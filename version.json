@@ -1,8 +1,8 @@
 {
-  "versionCode": 21,
-  "versionName": "2.5.1",
-  "url": "https://github.com/Shahzadalam786/alamtradex-downloads/releases/download/summu-v2.5.1/Summu-v2.5.1.apk",
-  "sha256": "0c70cbf37762c8f2b1771794a6ef1833ca7891b062328e83db0be49771ed67ca",
-  "sizeMb": 142.3,
-  "notes": "Trade ki sahi jaankari: MT5 me trade lag jaye to ab 'nahi laga' nahi bolti, aur Auto wahi trade dobara nahi lagata. Orb ab sirf mic ON hone par dikhta hai, mic OFF par gayab: battery ki bachat. App band ho tab bhi Hey Summu / Wake up Summu bolo: mic ON aur orb aa jayega. Licence, keys aur settings waise hi."
+  "versionCode": 22,
+  "versionName": "2.6.0",
+  "url": "https://github.com/Shahzadalam786/alamtradex-downloads/releases/download/summu-v2.6.0/Summu-v2.6.0.apk",
+  "sha256": "baa536076ef4117d77ce462a17d2d6a695bc2d61c18711682859b45c3e8eba66",
+  "sizeMb": 142.4,
+  "notes": "Notifications, Positions & Reports, Home ke dabbe theek, analysis me BOS, CHoCH aur FVG, aur phone lock ho tab bhi Auto trade (chaho to)."
 }
