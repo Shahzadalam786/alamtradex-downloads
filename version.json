@@ -1,9 +1,9 @@
 {
-  "versionCode": 25,
-  "versionName": "2.7.2",
+  "versionCode": 26,
+  "versionName": "2.7.3",
   "url": "https://alamtradex.vercel.app/api/apk",
-  "file": "https://github.com/Shahzadalam786/alamtradex-downloads/releases/download/summu-v2.7.2/Summu-v2.7.2.apk",
-  "sha256": "dace976d9c9338831257b66694658bb421157e61f0f742ae9d516db334a93cfb",
-  "sizeMb": 142.4,
-  "notes": "Naya: update ab ek hi baar download hota hai, aur \"Hey Summu\" app band hone par bhi jaagti hai. Kabhi \"download 425\" likha aaye to peeche download chal raha hai: thodi der me \"Update karo\" phir dabao. Poora hote hi install ho jayega."
+  "file": "https://github.com/Shahzadalam786/alamtradex-downloads/releases/download/summu-v2.7.3/Summu-v2.7.3.apk",
+  "sha256": "aafe49f71fc515e55c09c61281c47f601af0484676eb9d6a59c40adc9b7ecac9",
+  "sizeMb": 144.7,
+  "notes": "Naya: Home par mausam, AQI aur Hinglish khabar ka card, 11 naye 3D orb, bina AI key ke turant website, WhatsApp call aur message par naam (Settings se ON karo). Update ke neeche kabhi \"dobara-dabao\" likha aaye to bas \"Update karo\" ek baar phir dabao: file dobara download nahi hogi. Trading me risk hai."
 }
