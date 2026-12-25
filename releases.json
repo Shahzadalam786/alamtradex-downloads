@@ -1,6 +1,19 @@
 {
  "phone": [
   {
+   "v": "2.7.3",
+   "code": 26,
+   "date": "2026-12-25",
+   "notes": [
+    "Home par naya card: aapki jagah, time, mausam, AQI aur taaza khabar.",
+    "News Hinglish me: local, world, tech, share market aur forex. Bolo \"Aaj ka news kya hai\".",
+    "11 naye 3D orb: Lotus, Diamond, DNA, Heart, Galaxy aur aur bhi. Settings me chuno.",
+    "Website ab phone par hi turant banti hai, bina AI key aur bina limit ke.",
+    "WhatsApp call aur message par naam bolna. Shuru me OFF, Settings me ON karo.",
+    "Torch, volume, app kholna jaise kaam ab bolte hi."
+   ]
+  },
+  {
    "v": "2.7.2",
    "code": 25,
    "date": "2026-12-24",
@@ -98,6 +111,16 @@
   }
  ],
  "pc": [
+  {
+   "v": "10.15",
+   "code": 115,
+   "date": "2026-12-25",
+   "notes": [
+    "11 naye 3D orb aur Glass Ring: Summu AI > Look me chuno.",
+    "Website ab laptop par hi turant banti hai, bina AI key aur bina limit ke.",
+    "Volume, app kholna jaise kaam ab bolte hi hote hain."
+   ]
+  },
   {
    "v": "10.14",
    "code": 114,
