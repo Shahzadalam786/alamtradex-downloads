@@ -1,9 +1,9 @@
 {
-  "versionCode": 26,
-  "versionName": "2.7.3",
+  "versionCode": 27,
+  "versionName": "2.8.0",
   "url": "https://alamtradex.vercel.app/api/apk",
-  "file": "https://github.com/Shahzadalam786/alamtradex-downloads/releases/download/summu-v2.7.3/Summu-v2.7.3.apk",
-  "sha256": "aafe49f71fc515e55c09c61281c47f601af0484676eb9d6a59c40adc9b7ecac9",
-  "sizeMb": 144.7,
-  "notes": "Naya: Home par mausam, AQI aur Hinglish khabar ka card, 11 naye 3D orb, bina AI key ke turant website, WhatsApp call aur message par naam (Settings se ON karo). Update ke neeche kabhi \"dobara-dabao\" likha aaye to bas \"Update karo\" ek baar phir dabao: file dobara download nahi hogi. Trading me risk hai."
+  "file": "https://github.com/Shahzadalam786/alamtradex-downloads/releases/download/summu-v2.8.0/Summu-v2.8.0.apk",
+  "sha256": "b4301ac26544a50549b1f2b0bf23c6fb3d5c01ec2826718d0650e5cd29da29c5",
+  "sizeMb": 158.9,
+  "notes": "Naya offline Translator (text aur awaaz). Home par analysis ka chart. MT5 open-trades reading theek. Behtar offline Hindi awaaz."
 }
