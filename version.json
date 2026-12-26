@@ -1,9 +1,9 @@
 {
- "versionCode": 28,
- "versionName": "2.8.1",
- "url": "https://alamtradex.vercel.app/api/apk",
- "file": "https://github.com/Shahzadalam786/alamtradex-downloads/releases/download/summu-v2.8.1/Summu-v2.8.1.apk",
- "sha256": "fd3122bf929e45cf00b62e573168c42599c6073e998f27cca1885f49bb0e66d6",
- "sizeMb": 158.9,
- "notes": "'Hey Summu' app band hone par bhi jaage, iske liye saaf guide: Settings me 'Phone control' ko sabse zaroori bataya gaya — isi se Android band-app ko mic deta hai (sirf battery kaafi nahi)."
+  "versionCode": 29,
+  "versionName": "2.8.2",
+  "url": "https://alamtradex.vercel.app/api/apk",
+  "file": "https://github.com/Shahzadalam786/alamtradex-downloads/releases/download/summu-v2.8.2/Summu-v2.8.2.apk",
+  "sha256": "8315621210d6ac0060ef98031ff66c2225eca4921c3410f24ee3206aaf9461bc",
+  "sizeMb": 158.9,
+  "notes": "Signal me ab Entry + SL + TP teeno dikhte hain (pehle sirf SL/TP dikhta tha). Analysis ke baad ki tez notification awaaz (ringtone/alarm jaisi) band - ab silent, dikhti hai + vibrate, Summu khud bolkar result bata deti hai."
 }
