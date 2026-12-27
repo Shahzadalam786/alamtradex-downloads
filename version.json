@@ -1,9 +1,9 @@
 {
-  "versionCode": 29,
-  "versionName": "2.8.2",
+  "versionCode": 30,
+  "versionName": "2.8.3",
   "url": "https://alamtradex.vercel.app/api/apk",
-  "file": "https://github.com/Shahzadalam786/alamtradex-downloads/releases/download/summu-v2.8.2/Summu-v2.8.2.apk",
-  "sha256": "8315621210d6ac0060ef98031ff66c2225eca4921c3410f24ee3206aaf9461bc",
-  "sizeMb": 158.9,
-  "notes": "Signal me ab Entry + SL + TP teeno dikhte hain (pehle sirf SL/TP dikhta tha). Analysis ke baad ki tez notification awaaz (ringtone/alarm jaisi) band - ab silent, dikhti hai + vibrate, Summu khud bolkar result bata deti hai."
+  "file": "https://github.com/Shahzadalam786/alamtradex-downloads/releases/download/summu-v2.8.3/Summu-v2.8.3.apk",
+  "sha256": "5eb31585b1d8609bd286aae932b455b7edcaee44fd63f1c5d261b1b1f360c91b",
+  "sizeMb": 161.1,
+  "notes": "Phone ke gaane, photo aur files bolkar, bina internet bhi. Shopping compare. Trading features ka ek button, 3D hub, Hinglish news aur podcast, Transcribe, 10 naye orb. WhatsApp: aapka apna reply ab nahi padha jaata. Gold ki 2 nayi strategies."
 }
