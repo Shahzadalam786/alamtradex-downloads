@@ -1,6 +1,73 @@
 {
  "phone": [
   {
+   "v": "2.8.4",
+   "code": 31,
+   "date": "2026-12-27",
+   "notes": [
+    "MT5 ab khud baar baar nahi khulta: jab tak MT5 me sach me trade na ho, Summu use apne aap nahi kholti. Trade hai ya nahi, ye MT5 ki apni list se yaad rakhti hai.",
+    "Khule trade ki reading bhi kam: Reports par 10 minute me, Home par 30 minute me ek baar. Munafa beech me live price se chalta hai, battery bachti hai.",
+    "Auto mode: MT5 do baar kaam na kare (jaise login na ho), to 1 ghante tak khud nahi khulta aur wajah batata hai.",
+    "Update ki jaanch ab sach bolti hai: server tak na pahunch paye to \"Aap latest version par ho\" nahi, balki \"Update server tak nahi pahunch payi\" likha aata hai.",
+    "Naya version ab teen jagah dekha jaata hai, aur app kholte hi (har 10 minute me ek baar) pata chal jaata hai. Update screen kholne par bhi khud dekh leti hai.",
+    "Baaki sab waisa hi hai: design, 3D orb, awaaz aur saare features."
+   ]
+  },
+  {
+   "v": "2.8.3",
+   "code": 30,
+   "date": "2026-12-27",
+   "notes": [
+    "Net hai ya nahi, ab Summu ko hamesha pata hai. Bina internet ke bhi: phone ke gaane, photo, video aur file, naam ya din bolkar. \"Kal ki photo dikhao\", \"Arijit ke gaane chalao\". Menu me naya \"Phone files\".",
+    "Kaam ka naya tareeka: Summu pehle haalat dekhti hai, aapki har shart yaad rakhti hai, kaam ke baad nateeja jaanchti hai, aur na ho paye to saaf bolti hai.",
+    "Shopping: cheez aur budget batao, Summu kai dukaanon ke daam mila kar sabse achha option wajah ke saath batati hai. Order aur payment aap khud karte ho.",
+    "Call kisi bhi SIM se: SIM ka naam ya company bolo, ya number (SIM 1, SIM 2).",
+    "Gold ke liye 2 nayi strategies: G8 (kal ke high / low ka sweep + FVG) aur G9 (teen din ka rukh). Aath saal ke asli candles par kharcha kaat kar paas hui. Analysis me bhi dekhi jaati hain. Auto mode me ye on hain, Settings > MT5 me band kar sakte ho. Bitcoin par ye tareeke nahi tike, isliye wahan band hain. Trading me risk hai, munafe ki guarantee nahi.",
+    "Trading features ka ek button: off karo to app sirf aapka assistant dikhta hai, naye 3D hub ke saath.",
+    "News ab Hinglish me: chune hue akhbar, Ravish Kumar aur Abhisar Sharma ke channel, aur 20 sheheron ki khabrein (Gopalganj, Siwan, Patna, Delhi, Mumbai, Lucknow...). \"Kuch sunao\" bolo to 10 minute ka podcast.",
+    "Kaam shuru se ant tak: ab dikhta hai ki Summu kaam kar rahi hai. Phone app band kar de to adhoora kaam khota nahi.",
+    "WhatsApp: aapka apna reply ab kabhi padh kar nahi sunaya jaata, sirf aane wala message. Aap pehle hi reply kar do to Summu chup rehti hai. Message bhejne ke baad bhi sirf \"bhej diya\" bolti hai.",
+    "Analysis ke baad ringtone jaisi awaaz band ki.",
+    "10 naye 3D neural orb (Peacock, Phoenix, Brain, Tree...). Purane bade orb hata diye.",
+    "Awaaz me ehsaas, offline Hindi/English/Urdu ka uchcharan behtar, aur jawab tez: Google bheed me ho to bhi.",
+    "Menu ab chhota: saare features 6 group me, naam se. Naya About page: Terms, Privacy aur Refund poore app ke andar.",
+    "Transcribe: bolna ya recording seedha likhai me.",
+    "Summu aapki permission lekar aapke chune SIM se call par baat karti hai aur report deti hai. Naya hai: pehle kisi apne ke saath try karein.",
+    "Auto scan ka alag button, khule trade aur balance apne aap taaza. Gold ki chhoti scalp trade (15, 5 aur 1 minute) bhi, jise aap band kar sakte ho.",
+    "Zaroori baatein (Terms, Privacy, Refund) naye features ke hisaab se update hui: ek baar padh kar haan karein. Ab English me bhi. AI se bani photo par \"AI photo\" likha aata hai."
+   ]
+  },
+  {
+   "v": "2.8.2",
+   "code": 29,
+   "date": "2026-12-26",
+   "notes": [
+    "Signal me ab Entry + SL + TP teeno dikhte hain (pehle Bitcoin/Gold signal me sirf SL/TP dikhta tha).",
+    "Analysis ke baad jo tez notification awaaz (ringtone/alarm jaisi) bajti thi, wo band — ab silent (dikhti hai + vibrate), Summu khud bolkar result bata deti hai."
+   ]
+  },
+  {
+   "v": "2.8.1",
+   "code": 28,
+   "date": "2026-12-25",
+   "notes": [
+    "\"Hey Summu\" app band hone par bhi jaage, iske liye saaf guide: Settings me 'Phone control' ko sabse zaroori bataya gaya — isi se Android band app ko mic deta hai (sirf battery kaafi nahi).",
+    "'App band ho tab bhi jaage' section me ab bina chhute batata hai ki kaunsa setting on karna hai."
+   ]
+  },
+  {
+   "v": "2.8.0",
+   "code": 27,
+   "date": "2026-12-25",
+   "notes": [
+    "Naya Translator: text aur awaaz ka anuvaad, internet ke bina bhi. Pack ek baar lo, phir hamesha offline.",
+    "Home: analysis ke waqt chart dikhta hai; analysis khatam hote hi mausam-card wapas.",
+    "Open trades ka dabba theek: MT5 ki screen ki reading pehle ruk jaati thi, ab khule trade sahi dikhte hain.",
+    "Offline awaaz ki Hindi pehchaan behtar: 250+ shabd ab sahi bolti hai.",
+    "App ka code aur mazboot: reverse-engineering aur debugging se suraksha."
+   ]
+  },
+  {
    "v": "2.7.3",
    "code": 26,
    "date": "2026-12-25",
@@ -111,6 +178,48 @@
   }
  ],
  "pc": [
+  {
+   "v": "10.18",
+   "code": 118,
+   "date": "2026-12-27",
+   "notes": [
+    "Update ki jaanch ab sach bolti hai: server tak na pahunch paye to \"You have the newest version\" nahi, balki saaf likha aata hai ki server tak nahi pahunch paye.",
+    "Naya version ab teen jagah dekha jaata hai, taaki ek website band ho tab bhi update ki khabar mile.",
+    "Baaki sab waisa hi hai: design, 3D orb, awaaz aur saare features."
+   ]
+  },
+  {
+   "v": "10.17",
+   "code": 117,
+   "date": "2026-12-27",
+   "notes": [
+    "Net hai ya nahi, ab Summu ko hamesha pata hai. Bina internet ke bhi: PC ke gaane, photo, video aur file, naam ya din bolkar. All features me naya \"Files of this PC\".",
+    "Kaam ka naya tareeka: Summu pehle haalat dekhti hai, aapki har shart yaad rakhti hai, kaam ke baad nateeja jaanchti hai, aur na ho paye to saaf bolti hai.",
+    "Shopping: cheez aur budget batao, Summu kai dukaanon ke daam mila kar sabse achha option wajah ke saath batati hai. Order aur payment aap khud karte ho.",
+    "Gold ke liye 2 nayi strategies: G8 (kal ke high / low ka sweep + FVG) aur G9 (teen din ka rukh). Aath saal ke asli candles par kharcha kaat kar paas hui. Analysis me bhi dekhi jaati hain. Desk chalu ho to ye on hain, Strategy Tester > Strategies me band kar sakte ho. Bitcoin par ye tareeke nahi tike, isliye wahan band hain. Trading me risk hai, munafe ki guarantee nahi.",
+    "Nayi Today screen: mausam, aapka din, 10 minute ka podcast, aur Hinglish news: chune hue akhbar, Ravish Kumar aur Abhisar Sharma ke channel, 20 sheheron ki khabrein.",
+    "\"All features\" button: har feature naam se, ek jagah. Naya About page: Terms, Privacy aur Refund poore app ke andar.",
+    "Trading features ka ek button: off karo to app sirf aapka assistant dikhta hai.",
+    "10 naye 3D neural orb (Peacock, Phoenix, Brain, Tree...). Purane bade orb hata diye.",
+    "Transcribe: bolna ya recording seedha likhai me. Kaam chalte waqt ab dikhta hai ki Summu kaam kar rahi hai.",
+    "Awaaz me ehsaas, offline Hindi/English/Urdu ka uchcharan behtar, aur jawab tez: Google bheed me ho to bhi.",
+    "Gold ki chhoti scalp trade (15, 5 aur 1 minute), jise aap band kar sakte ho.",
+    "WhatsApp message bhejne ke baad Summu sirf \"bhej diya\" bolti hai, message dobara nahi padhti.",
+    "Setup and every screen text in English, with an English | Hinglish switch at the top of the setup.",
+    "Theek kiya: signal aate hi Desk ke dabbe ruk jaate the. Ab Entry, SL aur Target turant dikhte hain.",
+    "Zaroori baatein (Terms, Privacy, Refund) naye features ke hisaab se update hui: ek baar padh kar haan karein. AI se bani photo par \"AI photo\" likha aata hai."
+   ]
+  },
+  {
+   "v": "10.16",
+   "code": 116,
+   "date": "2026-12-25",
+   "notes": [
+    "Naya Translator: text 6 bhasha aur sunna 4 bhasha, internet ke bina. Pack ek baar lo, phir offline.",
+    "Offline awaaz ki Hindi pehchaan behtar: 250+ shabd ab sahi bolti hai.",
+    "App ka code aur mazboot: reverse-engineering aur debugging se suraksha."
+   ]
+  },
   {
    "v": "10.15",
    "code": 115,
