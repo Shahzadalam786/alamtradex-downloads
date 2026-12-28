@@ -1,9 +1,9 @@
 {
-  "versionCode": 31,
-  "versionName": "2.8.4",
+  "versionCode": 32,
+  "versionName": "2.8.5",
   "url": "https://alamtradex.vercel.app/api/apk",
-  "file": "https://github.com/Shahzadalam786/alamtradex-downloads/releases/download/summu-v2.8.4/Summu-v2.8.4.apk",
-  "sha256": "085cdd6d4626a713002b28c1a6c84a19b8169b0f84baf0446fd7ae574152b025",
+  "file": "https://github.com/Shahzadalam786/alamtradex-downloads/releases/download/summu-v2.8.5/Summu-v2.8.5.apk",
+  "sha256": "5713c35dfcc78f055c803770ae57133f23feb52814b29967ec594a10788cbb23",
   "sizeMb": 161.1,
-  "notes": "MT5 ab khud baar baar nahi khulta: trade sach me ho tabhi Summu use padhne kholti hai (battery bachti hai). Update ki jaanch bhi ab sach bolti hai. Baaki sab waisa hi: design, 3D orb, awaaz aur saare features."
+  "notes": "Trade par stop loss na ho to Summu ab laal chetavni deti hai, Home par aur Positions & Reports me. Baaki sab waisa hi: design, 3D orb, awaaz aur saare features."
 }
