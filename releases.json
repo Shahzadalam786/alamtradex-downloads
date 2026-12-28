@@ -1,6 +1,16 @@
 {
  "phone": [
   {
+   "v": "2.8.5",
+   "code": 32,
+   "date": "2026-12-28",
+   "notes": [
+    "Trade par stop loss na ho to Summu ab laal chetavni deti hai: Home par aur Positions & Reports me. Chetavni tabhi aati hai jab MT5 khud stop loss khaali dikhaye.",
+    "Stop loss MT5 ki screen par dikha hi na ho to Summu saaf likhti hai ki nahi dikha, andaza nahi lagati.",
+    "Baaki sab waisa hi hai: design, 3D orb, awaaz aur saare features."
+   ]
+  },
+  {
    "v": "2.8.4",
    "code": 31,
    "date": "2026-12-27",
@@ -178,6 +188,17 @@
   }
  ],
  "pc": [
+  {
+   "v": "10.19",
+   "code": 119,
+   "date": "2026-12-28",
+   "notes": [
+    "Emergency stop button ab har screen size par hamesha dikhta hai, badi screen aur lambe account balance ke saath bhi.",
+    "Summu AI screen ab turant aur smooth khulti hai: shuru ke kuchh second ka atakna khatam.",
+    "Demo ka time khatam hone wale card par ab koi message button ko nahi dhakta.",
+    "Baaki sab waisa hi hai: design, 3D orb, awaaz aur saare features."
+   ]
+  },
   {
    "v": "10.18",
    "code": 118,
