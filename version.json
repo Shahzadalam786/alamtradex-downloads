@@ -1,9 +1,9 @@
 {
-  "versionCode": 30,
-  "versionName": "2.8.3",
+  "versionCode": 31,
+  "versionName": "2.8.4",
   "url": "https://alamtradex.vercel.app/api/apk",
-  "file": "https://github.com/Shahzadalam786/alamtradex-downloads/releases/download/summu-v2.8.3/Summu-v2.8.3.apk",
-  "sha256": "5eb31585b1d8609bd286aae932b455b7edcaee44fd63f1c5d261b1b1f360c91b",
+  "file": "https://github.com/Shahzadalam786/alamtradex-downloads/releases/download/summu-v2.8.4/Summu-v2.8.4.apk",
+  "sha256": "085cdd6d4626a713002b28c1a6c84a19b8169b0f84baf0446fd7ae574152b025",
   "sizeMb": 161.1,
-  "notes": "Phone ke gaane, photo aur files bolkar, bina internet bhi. Shopping compare. Trading features ka ek button, 3D hub, Hinglish news aur podcast, Transcribe, 10 naye orb. WhatsApp: aapka apna reply ab nahi padha jaata. Gold ki 2 nayi strategies."
+  "notes": "MT5 ab khud baar baar nahi khulta: trade sach me ho tabhi Summu use padhne kholti hai (battery bachti hai). Update ki jaanch bhi ab sach bolti hai. Baaki sab waisa hi: design, 3D orb, awaaz aur saare features."
 }
