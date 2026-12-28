@@ -1,6 +1,19 @@
 {
  "phone": [
   {
+   "v": "2.9.4",
+   "code": 37,
+   "date": "2026-12-29",
+   "notes": [
+    "Alarm ab Summu ke andar hai. Bolo \"kal subah saadhe paanch baje jaga dena\": us waqt Summu khud bolkar jagati hai, internet ho ya na ho, phone lock ho tab bhi.",
+    "Jab tak aap nahi uthte, wo jagati rehti hai: 5 minute bolti hai, 3 minute rukti hai, phir se, lagbhag ek ghante tak. \"I am awake\" dabao ya \"Hey Summu\" bolo.",
+    "Reminder bhi Summu khud bolkar batati hai. OK nahi dabaya to 4, 10 aur 20 minute baad phir yaad dilati hai.",
+    "Podcast ab shuru se aakhir tak ek hi awaaz me, bina kat-kat ke. Net kamzor ho to wo thoda rukti hai, awaaz nahi badalti.",
+    "\"One voice everywhere\" on karo to Summu sab kuchh ek hi human awaaz me bolti hai: live baat bhi, internet ho ya na ho.",
+    "Baaki sab waisa hi hai: 3D orb, design, trading ke niyam aur saare features."
+   ]
+  },
+  {
    "v": "2.9.3",
    "code": 36,
    "date": "2026-12-29",
@@ -242,6 +255,19 @@
   }
  ],
  "pc": [
+  {
+   "v": "10.24",
+   "code": 124,
+   "date": "2026-12-29",
+   "notes": [
+    "Alarm ab Summu ke andar hai. Bolo \"kal subah saadhe paanch baje jaga dena\": us waqt Summu khud bolkar jagati hai, internet ho ya na ho. Bas laptop on aur Summu khula rakhna, chhota karke bhi chalega.",
+    "Jab tak aap nahi uthte, wo jagati rehti hai: 5 minute bolti hai, 3 minute rukti hai, phir se, lagbhag ek ghante tak. \"I am awake\" dabao ya \"Hey Summu\" bolo.",
+    "Reminder bhi Summu khud bolkar batati hai. OK nahi dabaya to 4, 10 aur 20 minute baad phir yaad dilati hai.",
+    "Podcast ab shuru se aakhir tak ek hi awaaz me, bina kat-kat ke. Net kamzor ho to wo thoda rukti hai, awaaz nahi badalti.",
+    "\"One voice everywhere\" on karo to Summu sab kuchh ek hi human awaaz me bolti hai: live baat bhi, internet ho ya na ho.",
+    "Baaki sab waisa hi hai: 3D orb, design, trading ke niyam aur saare features."
+   ]
+  },
   {
    "v": "10.23",
    "code": 123,
