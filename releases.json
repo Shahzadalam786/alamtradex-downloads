@@ -1,6 +1,21 @@
 {
  "phone": [
   {
+   "v": "2.9.0",
+   "code": 33,
+   "date": "2026-12-28",
+   "notes": [
+    "Settings ab 5 saaf hisson me: Aap aur look, Awaaz aur dimaag, Phone control, Trading aur news, Privacy aur backup.",
+    "Search: Menu aur Settings me sabse upar likho, feature ya setting turant mil jaati hai.",
+    "Poori app ab English me bhi: Settings me App ki bhasha chuno. Awaaz ki bhasha alag rehti hai.",
+    "Text size: Normal, Bada ya Bahut bada. Settings > Aap aur look me.",
+    "Strategies ab chhote saaf cards me, lambi jaankari Details me.",
+    "Naya Strategy report: aapke asli MT5 trades me kis strategy ne kamaya aur kisne gawaya. Purana result aage ki guarantee nahi.",
+    "Backup: chat, yaadein, settings aur keys password wali ek file me, naye phone me wapas. Licence, PIN aur auto trading jaan-boojh kar saath nahi jaate.",
+    "Baaki sab waisa hi hai: 3D orb, awaaz, trading ke niyam aur saare features."
+   ]
+  },
+  {
    "v": "2.8.5",
    "code": 32,
    "date": "2026-12-28",
@@ -188,6 +203,20 @@
   }
  ],
  "pc": [
+  {
+   "v": "10.20",
+   "code": 120,
+   "date": "2026-12-28",
+   "notes": [
+    "Desk par bade akshar, khaali dabbe nahi, aur Signal card me Gold aur Bitcoin alag-alag.",
+    "Quick search: Ctrl + K dabao, feature ya setting ka naam likho aur seedha khol lo.",
+    "Pehli baar ka setup ab 5 aasaan step me (pehle 11). Saari zaroori legal baatein waise hi hain.",
+    "Pearl Light theme ab Summu AI aur Scan screen par bhi poori light hai. Kaanch ka 3D gola waisa hi hai.",
+    "Strategy Tester: strategy ke naam ab ek doosre ke upar nahi aate, poore shabd dikhte hain.",
+    "Setup me naya Text size: akshar chhote ya bade karo.",
+    "Baaki sab waisa hi hai: 3D orb, awaaz, trading ke niyam aur saare features."
+   ]
+  },
   {
    "v": "10.19",
    "code": 119,
