@@ -1,9 +1,9 @@
 {
-  "versionCode": 36,
-  "versionName": "2.9.3",
+  "versionCode": 37,
+  "versionName": "2.9.4",
   "url": "https://alamtradex.vercel.app/api/apk",
-  "file": "https://github.com/Shahzadalam786/alamtradex-downloads/releases/download/summu-v2.9.3/Summu-v2.9.3.apk",
-  "sha256": "57fcccfb66f189c978582dffc86b03245463479e1f690007fd5b61fd65eca557",
-  "sizeMb": 161.4,
-  "notes": "Jawab ab bahut jaldi: pehla vaakya turant bolti hai, baaki jawab saath-saath banta hai. Chup rehne ke baad bhi bolte hi sunti hai. Baaki sab waisa hi: 3D orb, design, awaaz aur saare features."
+  "file": "https://github.com/Shahzadalam786/alamtradex-downloads/releases/download/summu-v2.9.4/Summu-v2.9.4.apk",
+  "sha256": "df1a56c77e33bae54ea8e157d82143ea9a470727a5e2de6aa06f5f95c8eaf322",
+  "sizeMb": 163.1,
+  "notes": "Alarm aur reminder ab Summu khud bolkar batati hai, internet ho ya na ho. Podcast shuru se aakhir tak ek hi awaaz me, bina kat-kat ke. Ek switch se live baat bhi usi human awaaz me. Baaki sab waisa hi."
 }
