@@ -1,6 +1,18 @@
 {
  "phone": [
   {
+   "v": "2.9.2",
+   "code": 35,
+   "date": "2026-12-28",
+   "notes": [
+    "Insaan jaisi awaaz ab phone me khud aa jaati hai: Wi-Fi par, 395 MB, ek hi baar. Net na ho ya free limit khatam ho, tab bhi wahi awaaz bolti hai. Nahi chahiye to Settings se hata sakte ho.",
+    "Zyada feelings: namaste par narmi, target lagne par khushi, nuksaan par sukoon, fraud ki baat par gambhir awaaz. Bina wajah koi acting nahi.",
+    "Phone thoda dheema ho tab bhi insaan jaisi awaaz hi bolegi. Chhoti awaaz sirf bahut dheeme phone par.",
+    "Roz ki chhoti lines us awaaz me pehle se taiyaar rehti hain, isliye bina net ke bhi jaldi jawab.",
+    "Baaki sab waisa hi hai: 3D orb, design, trading ke niyam aur saare features."
+   ]
+  },
+  {
    "v": "2.9.1",
    "code": 34,
    "date": "2026-12-28",
@@ -216,6 +228,19 @@
   }
  ],
  "pc": [
+  {
+   "v": "10.22",
+   "code": 122,
+   "date": "2026-12-28",
+   "notes": [
+    "Insaan jaisi awaaz ab PC me khud aa jaati hai: Wi-Fi par, 395 MB, ek hi baar. Net na ho ya free limit khatam ho, tab bhi wahi awaaz bolti hai. Nahi chahiye to Setup > Voice se hata sakte ho.",
+    "Zyada feelings: namaste par narmi, target lagne par khushi, nuksaan par sukoon, fraud ki baat par gambhir awaaz. Bina wajah koi acting nahi.",
+    "PC thoda dheema ho tab bhi insaan jaisi awaaz hi bolegi. Chhoti awaaz sirf bahut dheeme PC par.",
+    "Roz ki chhoti lines us awaaz me pehle se taiyaar rehti hain, isliye bina net ke bhi jaldi jawab.",
+    "Beech me ruki hui line ab agli baar adhoori nahi bolti.",
+    "Baaki sab waisa hi hai: 3D orb, design, trading ke niyam aur saare features."
+   ]
+  },
   {
    "v": "10.21",
    "code": 121,
