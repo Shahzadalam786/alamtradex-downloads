@@ -1,6 +1,19 @@
 {
  "phone": [
   {
+   "v": "2.9.1",
+   "code": 34,
+   "date": "2026-12-28",
+   "notes": [
+    "Awaaz: asli insaan jaisi live awaaz ab jaldi wapas aati hai. Google ki muft limit aksar ek minute ki hoti hai; pehle app usse ghanton ki samajh leti thi aur tab tak chhoti offline awaaz bolti thi.",
+    "Seedha jawab: \"Kya tum sun rahi ho?\" poochho to bas \"Haan ji, sun rahi hoon. Boliye.\" Chhoti baat ka chhota jawab.",
+    "\"Trading system on karo\" ya \"band karo\" ab saaf samajhti hai aur turant karti hai. Auto trading isse apne aap chalu nahi hoti.",
+    "Jaldi sunna aur jaldi jawab: aap rukte hi baat likhni shuru ho jaati hai, aur roz ke chhote jawab pehle se taiyaar rehte hain.",
+    "Baat beech me toote to aapka sawaal yaad rehta hai aur jawab wahin se milta hai.",
+    "Baaki sab waisa hi hai: 3D orb, design, trading ke niyam aur saare features."
+   ]
+  },
+  {
    "v": "2.9.0",
    "code": 33,
    "date": "2026-12-28",
@@ -203,6 +216,20 @@
   }
  ],
  "pc": [
+  {
+   "v": "10.21",
+   "code": 121,
+   "date": "2026-12-28",
+   "notes": [
+    "Awaaz: asli insaan jaisi live awaaz ab jaldi wapas aati hai. Google ki muft limit aksar ek minute ki hoti hai; pehle app usse ghanton ki samajh leti thi aur tab tak chhoti offline awaaz bolti thi.",
+    "Seedha jawab: \"Kya tum sun rahi ho?\" poochho to bas \"Haan ji, sun rahi hoon. Boliye.\" Chhoti baat ka chhota jawab.",
+    "\"Trading system on karo\" ab saaf samajhti hai aur turant karti hai. Trading desk isse apne aap chalu nahi hota.",
+    "Jaldi sunna aur jaldi jawab: aap rukte hi baat likhni shuru ho jaati hai, aur roz ke chhote jawab pehle se taiyaar rehte hain.",
+    "Baat beech me toote to aapka sawaal yaad rehta hai aur jawab wahin se milta hai.",
+    "SCOUT: internet wapas aate hi laal \"Error\" khud hat jaata hai.",
+    "Baaki sab waisa hi hai: 3D orb, design, trading ke niyam aur saare features."
+   ]
+  },
   {
    "v": "10.20",
    "code": 120,
