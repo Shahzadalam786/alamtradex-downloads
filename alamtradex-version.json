@@ -1,8 +1,8 @@
 {
-  "build": 119,
-  "version": "10.19",
-  "url": "https://github.com/Shahzadalam786/alamtradex-downloads/releases/download/pc-v10.19/Summu_PC_Setup_v10.19.exe",
-  "sha256": "9a750c14d85519ac3cd4902ffa1eefb28395b29378e30822a9f2b28200f07a4c",
+  "build": 120,
+  "version": "10.20",
+  "url": "https://github.com/Shahzadalam786/alamtradex-downloads/releases/download/pc-v10.20/Summu_PC_Setup_v10.20.exe",
+  "sha256": "25dbb44fd63580f540e15b9facc91ff963a23cdcfa7a489c575e1d320df2c73a",
   "sizeMb": 169,
-  "notes": "Emergency stop button ab har screen size par dikhta hai, aur Summu AI screen turant khulti hai. Baaki sab waisa hi: design, 3D orb, awaaz aur saare features."
+  "notes": "Desk par bade akshar, Ctrl + K se quick search, 5 step ka setup aur poori light theme. Baaki sab waisa hi: 3D orb, awaaz aur saare features."
 }
