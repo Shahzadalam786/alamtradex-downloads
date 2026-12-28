@@ -1,9 +1,9 @@
 {
-  "versionCode": 32,
-  "versionName": "2.8.5",
+  "versionCode": 33,
+  "versionName": "2.9.0",
   "url": "https://alamtradex.vercel.app/api/apk",
-  "file": "https://github.com/Shahzadalam786/alamtradex-downloads/releases/download/summu-v2.8.5/Summu-v2.8.5.apk",
-  "sha256": "5713c35dfcc78f055c803770ae57133f23feb52814b29967ec594a10788cbb23",
-  "sizeMb": 161.1,
-  "notes": "Trade par stop loss na ho to Summu ab laal chetavni deti hai, Home par aur Positions & Reports me. Baaki sab waisa hi: design, 3D orb, awaaz aur saare features."
+  "file": "https://github.com/Shahzadalam786/alamtradex-downloads/releases/download/summu-v2.9.0/Summu-v2.9.0.apk",
+  "sha256": "5cc7f84af85d11b9c8a331d3e0e15eebeb8b659dabb4ce0ae86c75f2623660d0",
+  "sizeMb": 161.4,
+  "notes": "Settings ab saaf hisson me, search, poori app English me bhi, Backup, aur Strategy report. Baaki sab waisa hi: 3D orb, awaaz aur saare features."
 }
