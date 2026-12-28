@@ -1,6 +1,20 @@
 {
  "phone": [
   {
+   "v": "2.9.3",
+   "code": 36,
+   "date": "2026-12-29",
+   "notes": [
+    "Jawab ab bahut jaldi: Summu pehla vaakya bolna shuru kar deti hai jab baaki jawab abhi likha ja raha hota hai. Pehle poora jawab ban jaane tak chup rehti thi.",
+    "Ek galti theek: phone achhe AI model se galat tareeke se poochta tha, isliye jawab ghoom kar der se aata tha. Ab seedha sahi model jawab deta hai.",
+    "Aapki yaadein ab phone me hi turant dekhi jaati hain, internet ka wait nahi.",
+    "Baat ke beech me chup ho jao to live line ab turant band nahi hoti. Dobara bolte hi sunti hai, line judne ka wait nahi.",
+    "Aap bolna ya likhna shuru karte ho, tabhi se jawab ka raasta khul jaata hai.",
+    "Line beech me toot jaye to jawab wahin se aage badhta hai, dohraaya nahi jaata.",
+    "Baaki sab waisa hi hai: 3D orb, design, trading ke niyam aur saare features."
+   ]
+  },
+  {
    "v": "2.9.2",
    "code": 35,
    "date": "2026-12-28",
@@ -228,6 +242,20 @@
   }
  ],
  "pc": [
+  {
+   "v": "10.23",
+   "code": 123,
+   "date": "2026-12-29",
+   "notes": [
+    "Jawab ab bahut jaldi: Summu pehla vaakya bolna shuru kar deti hai jab baaki jawab abhi likha ja raha hota hai. Pehle poora jawab ban jaane tak chup rehti thi.",
+    "Screen ki animation ke liye hone wala lagbhag ek second ka wait hata diya.",
+    "Screens pehli baar kholne par ab app nahi atakti. All panels wali screen pehle lagbhag do second ruk jaati thi.",
+    "Baat ke beech me chup ho jao to live line ab turant band nahi hoti. Dobara bolte hi sunti hai, line judne ka wait nahi.",
+    "Aap bolna ya likhna shuru karte ho, tabhi se jawab ka raasta khul jaata hai.",
+    "Line beech me toot jaye to jawab wahin se aage badhta hai, dohraaya nahi jaata.",
+    "Baaki sab waisa hi hai: 3D orb, design, trading ke niyam aur saare features."
+   ]
+  },
   {
    "v": "10.22",
    "code": 122,
