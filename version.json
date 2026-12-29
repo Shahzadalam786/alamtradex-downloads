@@ -1,9 +1,9 @@
 {
-  "versionCode": 38,
-  "versionName": "2.9.5",
+  "versionCode": 39,
+  "versionName": "2.9.6",
   "url": "https://alamtradex.vercel.app/api/apk",
-  "file": "https://github.com/Shahzadalam786/alamtradex-downloads/releases/download/summu-v2.9.5/Summu-v2.9.5.apk",
-  "sha256": "21dbae6e3016d4fbd3be9073b981fc3e283352eb513a804ac438a121341e3623",
+  "file": "https://github.com/Shahzadalam786/alamtradex-downloads/releases/download/summu-v2.9.6/Summu-v2.9.6.apk",
+  "sha256": "ee785678af823daea898d474b8e62161e5bb64fd38356f0af618421ddf82594b",
   "sizeMb": 164.1,
-  "notes": "Alarm aur reminder ab Summu khud bolkar batati hai, internet ho ya na ho, aur reminder ab har haal me bolkar aata hai. Podcast shuru se aakhir tak ek hi awaaz me, bina kat-kat ke. Ek switch se live baat bhi usi human awaaz me. Baaki sab waisa hi."
+  "notes": "Summu ab turant jawab deti hai: baat khatam hote hi uski awaaz me chhota sa Hmm ya Achha, phir seedha jawab. Ek baat me ek hi awaaz. Sunna behtar: saans lene par vaakya nahi katta. Baaki sab waisa hi."
 }
