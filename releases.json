@@ -1,6 +1,18 @@
 {
  "phone": [
   {
+   "v": "2.9.6",
+   "code": 39,
+   "date": "2026-12-30",
+   "notes": [
+    "Summu ab turant jawab deti hai: aapki baat khatam hote hi usi ki awaaz me chhota sa \"Hmm\" ya \"Achha\", aur uske peeche seedha jawab.",
+    "Ek baat me ek hi awaaz: jo awaaz jawab shuru kare wahi khatam kare. Lambi baat me beech me doosri awaaz nahi aati.",
+    "Sunna behtar: saans lene par vaakya nahi katta, \"aur\", \"ki\" jaise shabd ke baad Summu intezaar karti hai, aur uske bolte hi kaha gaya shabd bhi nahi chhootta.",
+    "Setting me \"Quick reply\" switch: chhoti awaaz nahi chahiye to band kar sakte hain.",
+    "Baaki sab waisa hi hai: 3D orb, design, trading ke niyam aur saare features."
+   ]
+  },
+  {
    "v": "2.9.5",
    "code": 38,
    "date": "2026-12-29",
@@ -265,6 +277,18 @@
   }
  ],
  "pc": [
+  {
+   "v": "10.26",
+   "code": 126,
+   "date": "2026-12-30",
+   "notes": [
+    "Summu ab turant jawab deti hai: aapki baat khatam hote hi usi ki awaaz me chhota sa \"Hmm\" ya \"Achha\", aur uske peeche seedha jawab.",
+    "Ek baat me ek hi awaaz: jo awaaz jawab shuru kare wahi khatam kare. Lambi baat me beech me doosri awaaz nahi aati.",
+    "Sunna behtar: saans lene par vaakya nahi katta, \"aur\", \"ki\" jaise shabd ke baad Summu intezaar karti hai, aur uske bolte hi kaha gaya shabd bhi nahi chhootta.",
+    "Setting me \"Quick reply\" switch: chhoti awaaz nahi chahiye to band kar sakte hain.",
+    "Baaki sab waisa hi hai: 3D orb, design, trading ke niyam aur saare features."
+   ]
+  },
   {
    "v": "10.25",
    "code": 125,
