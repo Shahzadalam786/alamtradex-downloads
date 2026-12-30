@@ -1,6 +1,19 @@
 {
  "phone": [
   {
+   "v": "2.9.7",
+   "code": 40,
+   "date": "2026-12-30",
+   "notes": [
+    "Awaaz ab insaan ke aur kareeb: Google ki awaaz ko ab bataya jata hai ki Hindi bolni hai. Pehle wo angrezi lehje me Hindi bolti thi, isliye robot jaisi lagti thi.",
+    "\"Haan ji, boliye\" aur uske baad ka jawab ab ek hi awaaz me. Kisi aur recording ki awaaz beech me nahi aati.",
+    "Kamzor net par bhi shabd beech se nahi katte: Summu ab baat poori hone par hi rukti hai.",
+    "Jaldi shuruaat: Google tak ka raasta pehle se khula rehta hai, aur sabse insaan jaisi awaaz wala model pehle bolta hai.",
+    "Awaaz achhi na lage to boliye \"awaaz robot jaisi hai\" ya \"asli awaaz me bolo\": Summu khud apni sabse achhi awaaz par aa jati hai.",
+    "Baaki sab waisa hi hai: 3D orb, design, trading ke niyam aur saare features."
+   ]
+  },
+  {
    "v": "2.9.6",
    "code": 39,
    "date": "2026-12-30",
@@ -277,6 +290,19 @@
   }
  ],
  "pc": [
+  {
+   "v": "10.27",
+   "code": 127,
+   "date": "2026-12-30",
+   "notes": [
+    "Awaaz ab insaan ke aur kareeb: Google ki awaaz ko ab bataya jata hai ki Hindi bolni hai. Pehle wo angrezi lehje me Hindi bolti thi, isliye robot jaisi lagti thi.",
+    "\"Haan ji, boliye\" aur uske baad ka jawab ab ek hi awaaz me. Kisi aur recording ki awaaz beech me nahi aati.",
+    "Kamzor net par bhi shabd beech se nahi katte: Summu ab baat poori hone par hi rukti hai.",
+    "Sabse insaan jaisi awaaz wala model ab pehle bolta hai: baat, khabar aur podcast, sab me.",
+    "Awaaz achhi na lage to boliye \"awaaz robot jaisi hai\" ya \"asli awaaz me bolo\": Summu khud apni sabse achhi awaaz par aa jati hai.",
+    "Baaki sab waisa hi hai: 3D orb, design, trading ke niyam aur saare features."
+   ]
+  },
   {
    "v": "10.26",
    "code": 126,
