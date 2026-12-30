@@ -1,6 +1,19 @@
 {
  "phone": [
   {
+   "v": "2.9.8",
+   "code": 41,
+   "date": "2026-12-30",
+   "notes": [
+    "Dheeme net par bhi awaaz aati hai: pehle line khulne me der lagti to sirf text aata tha. Ab Summu judne ka intezaar karti hai aur bolti hai.",
+    "Ek galti theek: jawab ke baad Summu kabhi kabhi \"abhi bol rahi hoon\" par atak jati thi aur aage chup rehti thi.",
+    "Jaldi shuruaat: app khuli ho to Google tak ki line pehle se taiyaar rehti hai, aapke bolte hi baat shuru.",
+    "Bolne ki raftaar ab aam baat-cheet jaisi. Awaaz aur jazbaat wahi hain, bas khinch kar dheere nahi bolti.",
+    "Net bahut dheema ho to Summu screen par bata deti hai ki wo jud rahi hai.",
+    "Baaki sab waisa hi hai: 3D orb, design, trading ke niyam aur saare features."
+   ]
+  },
+  {
    "v": "2.9.7",
    "code": 40,
    "date": "2026-12-30",
@@ -290,6 +303,17 @@
   }
  ],
  "pc": [
+  {
+   "v": "10.28",
+   "code": 128,
+   "date": "2026-12-30",
+   "notes": [
+    "Dheeme net par bhi awaaz aati hai: pehle line khulne me der lagti to sirf text aata tha. Ab Summu judne ka intezaar karti hai aur bolti hai.",
+    "Jaldi shuruaat: app ki window saamne ho to Google tak ki line pehle se taiyaar rehti hai, aapke bolte hi baat shuru.",
+    "Bolne ki raftaar ab aam baat-cheet jaisi. Awaaz aur jazbaat wahi hain, bas khinch kar dheere nahi bolti.",
+    "Baaki sab waisa hi hai: 3D orb, design, trading ke niyam aur saare features."
+   ]
+  },
   {
    "v": "10.27",
    "code": 127,
