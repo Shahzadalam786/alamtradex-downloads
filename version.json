@@ -1,9 +1,9 @@
 {
-  "versionCode": 44,
-  "versionName": "3.0.0",
+  "versionCode": 45,
+  "versionName": "3.0.1",
   "url": "https://alamtradex.vercel.app/api/apk",
-  "file": "https://github.com/Shahzadalam786/alamtradex-downloads/releases/download/summu-v3.0.0/Summu-v3.0.0.apk",
-  "sha256": "226ac09d766029e83184ddba939558e09776531fee00dd865b7fe7c05236ba61",
-  "sizeMb": 173.5,
-  "notes": "Demo poora hone par Summu ki baat ab Licence page ke andar apni jagah par aati hai, title ke upar nahi. App English me ho to ye baat bhi English me."
+  "file": "https://github.com/Shahzadalam786/alamtradex-downloads/releases/download/summu-v3.0.1/Summu-v3.0.1.apk",
+  "sha256": "7918dfd4cc02afbb8beeb06a6afc5f865e6a1c2c64b24ae808083595d7433f98",
+  "sizeMb": 173.6,
+  "notes": "Naye update ki khabar ab Summu band ho tab bhi aati hai. Naya: phone lock ho tab bhi bolkar kaam (aap on karo tabhi). Summu baat dohrati nahi aur net toote to wahin se aage bolti hai."
 }
