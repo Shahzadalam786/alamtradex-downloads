@@ -1,6 +1,30 @@
 {
  "phone": [
   {
+   "v": "2.9.9",
+   "code": 42,
+   "date": "2027-01-02",
+   "notes": [
+    "\"Haan ji\" ke baad ab kabhi chup nahi: net ya key ki dikkat ho to insaan ki awaaz me batati hai, aur jawab screen par bhi likh deti hai. Setup me paste ki hui key bhi ab khoti nahi.",
+    "Jaldi jawab: dimaag ko sochne me waqt lage to bhi aam taur par 1 second ke andar Summu ki awaaz aati hai, aur bina internet wala dimaag pehla vaakya bante hi bolne lagta hai. Net juda dikhe par chal na raha ho to kuchh second me khud aage badh jaati hai. Key galat ho to turant batati hai.",
+    "Bolte waqt awaaz ab badalti nahi: hasna, rona, gussa, har feeling me wahi ek insaan. Patli ya bhaagti hui nahi, aur lambi chup aadhi.",
+    "Offline \"Human voice\" ab poori quality me: awaaz aur saaf aur insaan ke aur kareeb. 330 MB ka naya hissa Wi-Fi par khud aata hai, un phones par jo ise tez chala sakte hain.",
+    "Zayro ab mard ki tarah bolta hai: gussa sach ka gussa, khushi me hansi, kabhi ladki jaisi acting nahi.",
+    "Ek saath kai kaam bolo, sab honge: \"awaaz 40 karo, torch jalao aur kal subah 7 baje jagana\".",
+    "Baat ke beech net chala jaye, chahe aap bol hi rahe ho: aapki poori baat suni jaati hai aur Summu usi waqt apni offline awaaz me aage badhti hai. Dobara nahi bolna padta, aur ho chuka kaam do baar nahi hota. Iske liye \"Human voice\" ek baar download karni hai.",
+    "Gaana ya video ab tabhi chalta hai jab aap maango.",
+    "Charger aur battery ki khabar ab aapka naam lekar.",
+    "Agla update khud download hoga, aur phone ki screen par chhoti window aayegi: bas \"Update now\" dabao. Iske liye \"Display over other apps\" on rakhein.",
+    "Kaunsi baat par kaunsi feeling honi chahiye, ye Summu khud samajhti hai. Kisi ko bolna nahi padta.",
+    "Bina internet ke bhi baat-cheet aur kaam, agar offline brain ek baar download kiya ho (2.5 GB, 6 GB RAM wala phone).",
+    "Bangla, Bhojpuri aur Urdu me bhi hukm samajhti hai. Taiyaar jawab aur awaaz bina internet ke bhi usi bhasha me.",
+    "English chunne par Summu ab khud se kuchh nahi bolti, aur jawab se pehle \"script\" jaisa shabd nahi aata.",
+    "Volume theek usi number par jata hai jo aap bolo, aur alarm hatane ke baad Summu jaanchti hai ki wo sach me hat gaya. Dheeme phone par \"Hey Summu\" behtar sunti hai.",
+    "Naye licence ke daam badle hain, Licence page par dekhein. Purane licence waise hi chalte rahenge.",
+    "Baaki sab waisa hi hai: 3D orb, design, trading ke niyam aur saare features."
+   ]
+  },
+  {
    "v": "2.9.8",
    "code": 41,
    "date": "2026-12-30",
@@ -303,6 +327,30 @@
   }
  ],
  "pc": [
+  {
+   "v": "10.29",
+   "code": 129,
+   "date": "2027-01-02",
+   "notes": [
+    "\"Haan ji\" ke baad ab kabhi chup nahi: net ya key ki dikkat ho to insaan ki awaaz me batati hai, aur jawab screen par bhi likh deti hai. Setup me paste ki hui key bhi ab khoti nahi.",
+    "Jaldi jawab: dimaag ko sochne me waqt lage to bhi aam taur par 1 second ke andar Summu ki awaaz aati hai, aur bina internet wala dimaag pehla vaakya bante hi bolne lagta hai. Net juda dikhe par chal na raha ho to kuchh second me khud aage badh jaati hai. Key galat ho to turant batati hai.",
+    "Bolte waqt awaaz ab badalti nahi: hasna, rona, gussa, har feeling me wahi ek insaan. Patli ya bhaagti hui nahi, aur lambi chup aadhi.",
+    "Offline \"Human voice\" ab poori quality me: awaaz aur saaf aur insaan ke aur kareeb. 330 MB ka naya hissa Wi-Fi par khud aata hai, agar laptop ise tez chala sake.",
+    "Zayro ab mard ki tarah bolta hai: gussa sach ka gussa, khushi me hansi, kabhi ladki jaisi acting nahi.",
+    "Ek saath kai kaam bolo, sab honge: \"awaaz 40 karo, Excel kholo aur kal subah 7 baje meeting yaad dilana\".",
+    "Baat ke beech net chala jaye, chahe aap bol hi rahe ho: aapki poori baat suni jaati hai aur Summu usi waqt apni offline awaaz me aage badhti hai. Dobara nahi bolna padta, aur ho chuka kaam do baar nahi hota. Iske liye \"Human voice\" ek baar download karni hai.",
+    "Gaana ya video ab tabhi chalta hai jab aap maango.",
+    "Charger aur battery ki khabar ab aapka naam lekar.",
+    "Agla update khud download hoga, aur Summu chhoti (minimise) ho tab bhi screen par window aayegi: bas \"Update now\" dabao.",
+    "Kaunsi baat par kaunsi feeling honi chahiye, ye Summu khud samajhti hai. Kisi ko bolna nahi padta.",
+    "Bina internet ke bhi baat-cheet aur kaam, agar offline brain ek baar download kiya ho.",
+    "Bangla, Bhojpuri aur Urdu me bhi hukm samajhti hai. Taiyaar jawab aur awaaz bina internet ke bhi usi bhasha me.",
+    "English chunne par Summu ab khud se kuchh nahi bolti, aur jawab se pehle \"script\" jaisa shabd nahi aata.",
+    "Volume theek usi number par jata hai jo aap bolo, aur alarm hatane ke baad Summu jaanchti hai ki wo sach me hat gaya.",
+    "Naye licence ke daam badle hain, Licence page par dekhein. Purane licence waise hi chalte rahenge.",
+    "Baaki sab waisa hi hai: 3D orb, design, trading ke niyam aur saare features."
+   ]
+  },
   {
    "v": "10.28",
    "code": 128,
