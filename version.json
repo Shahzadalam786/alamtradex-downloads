@@ -1,9 +1,9 @@
 {
-  "versionCode": 43,
-  "versionName": "2.9.9",
+  "versionCode": 44,
+  "versionName": "3.0.0",
   "url": "https://alamtradex.vercel.app/api/apk",
-  "file": "https://github.com/Shahzadalam786/alamtradex-downloads/releases/download/summu-v2.9.9/Summu-v2.9.9.apk",
-  "sha256": "6640d5e56bd0c7a48cbced77a84a2704759a334d71e14c262eacea559697d236",
+  "file": "https://github.com/Shahzadalam786/alamtradex-downloads/releases/download/summu-v3.0.0/Summu-v3.0.0.apk",
+  "sha256": "226ac09d766029e83184ddba939558e09776531fee00dd865b7fe7c05236ba61",
   "sizeMb": 173.5,
-  "notes": "\"Haan ji\" ke baad ab kabhi chup nahi. Har feeling me wahi ek awaaz, zyada asli. Ek saath kai kaam. Gaana sirf maangne par. Charger ki khabar naam lekar. Agla update phone ki screen par khud dikhega."
+  "notes": "Demo poora hone par Summu ki baat ab Licence page ke andar apni jagah par aati hai, title ke upar nahi. App English me ho to ye baat bhi English me."
 }
