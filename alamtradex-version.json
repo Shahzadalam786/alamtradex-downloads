@@ -1,8 +1,8 @@
 {
-  "build": 131,
-  "version": "10.30",
-  "url": "https://github.com/Shahzadalam786/alamtradex-downloads/releases/download/pc-v10.30/Summu_PC_Setup_v10.30.exe",
-  "sha256": "7956d47c87bc2fefccc821f6756690b64aa52e92b7c9424249d7ea2b20d4ae2a",
+  "build": 132,
+  "version": "10.31",
+  "url": "https://github.com/Shahzadalam786/alamtradex-downloads/releases/download/pc-v10.31/Summu_PC_Setup_v10.31.exe",
+  "sha256": "cb16c1a11361c1275a0c6a5efeb258363454859d7791a0ac48d1043f7238cb91",
   "sizeMb": 182.5,
-  "notes": "Strategy Tester me saare naam ab saaf padhe jaate hain. Photo Studio ka left panel chhoti screen par bhi poora dikhta hai."
+  "notes": "Auto trading: demo par Start ek baar dabao, phir chalu rehti hai. Desk, Agent Room aur Strategy Tester naye roop me, live scan saaf dikhta hai. Har tab ka text saaf padha jaata hai."
 }
