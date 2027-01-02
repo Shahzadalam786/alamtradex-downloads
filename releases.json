@@ -1,6 +1,19 @@
 {
  "phone": [
   {
+   "v": "3.0.1",
+   "code": 45,
+   "date": "2027-01-02",
+   "notes": [
+    "Naye update ki khabar ab Summu band ho tab bhi aati hai. Phone din me kai baar khud dekh leta hai.",
+    "Naya: \"Unlock and do what I say\" (Settings > Awaaz aur dimaag). Phone lock ho aur aap bolo \"Hey Summu, YouTube kholo\", to Summu aapke PIN se phone kholkar kaam karti hai. Ye tabhi chalta hai jab aap khud on karo, aur shuru me sirf aapki awaaz par.",
+    "Summu ek hi baat ya ek hi shuruaat baar baar nahi bolti.",
+    "Bolte waqt net toote to Summu wahin se aage bolti hai jahan ruki thi.",
+    "Google ki free limit khatam ho to Summu ko pehle se pata hota hai, isliye aap intezaar nahi karte.",
+    "Baaki sab waisa hi hai: awaaz, 3D orb, design aur saare features. Trading me kuchh nahi badla."
+   ]
+  },
+  {
    "v": "3.0.0",
    "code": 44,
    "date": "2027-01-02",
@@ -337,6 +350,21 @@
   }
  ],
  "pc": [
+  {
+   "v": "10.31",
+   "code": 132,
+   "date": "2027-01-02",
+   "notes": [
+    "Auto trading: \"Start\" ek baar dabao, phir restart ya update ke baad bhi chalu rehti hai (real account par Setup > Risk me on karo). Kamzor net par bhi Summu MT5 ke chart se mauka dhoondhti rehti hai.",
+    "Demo account par sabse chhota lot aapki risk limit se thoda upar ho (2% tak), to trade ab liya jaata hai. Real account par ye tabhi hota hai jab aap Setup > Risk me khud on karo.",
+    "Desk, Agent Room aur Strategy Tester naye roop me: saaf dikhta hai ki abhi kaunsa market aur kaunsi strategy scan ho rahi hai, kiska intezaar hai, aur koi trade kyun nahi liya.",
+    "Har tab ka text ab saaf padha jaata hai: bade akshar, koi kata hua ya ek doosre par chadha hua text nahi. Tester ki table poori dikhti hai.",
+    "Price aur scan ab beech me jamte nahi: line ruke to app khud dobara judta hai.",
+    "Summu ek hi baat ya ek hi shuruaat baar baar nahi bolti, aur bolte waqt net toote to wahin se aage bolti hai.",
+    "Google ki free limit khatam ho to Summu ko pehle se pata hota hai, isliye aap intezaar nahi karte.",
+    "Baaki sab waisa hi hai: awaaz, 3D orb aur saare features."
+   ]
+  },
   {
    "v": "10.30",
    "code": 131,
