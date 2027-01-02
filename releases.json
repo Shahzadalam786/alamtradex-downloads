@@ -1,6 +1,16 @@
 {
  "phone": [
   {
+   "v": "3.0.0",
+   "code": 44,
+   "date": "2027-01-02",
+   "notes": [
+    "Demo poora hone par Summu ya Zayro ki baat ab Licence page ke andar apni jagah par likhi aati hai. Pehle wo title ke upar chadh jaati thi.",
+    "App English me ho to ye baat bhi ab English me likhi aati hai.",
+    "Baaki sab waisa hi hai: awaaz, 3D orb, design, trading ke niyam aur saare features."
+   ]
+  },
+  {
    "v": "2.9.9",
    "code": 43,
    "date": "2027-01-02",
@@ -327,6 +337,16 @@
   }
  ],
  "pc": [
+  {
+   "v": "10.30",
+   "code": 131,
+   "date": "2027-01-02",
+   "notes": [
+    "Strategy Tester: saare naam ab saaf padhe jaate hain. Koi naam doosre naam, gucche ya chart ke upar nahi chadhta, aur chhoti screen par naam chhupte nahi.",
+    "Photo Studio: left panel chhoti screen par bhi poora dikhta hai, \"Look\" wala hissa ab neeche nahi kat-ta.",
+    "Baaki sab waisa hi hai: awaaz, 3D orb, design, trading ke niyam aur saare features."
+   ]
+  },
   {
    "v": "10.29",
    "code": 130,
