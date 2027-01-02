@@ -1,0 +1,23 @@
+name: assemble
+on: { push: { branches: [assemble] } }
+permissions: { contents: write }
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    env: { GH_TOKEN: "${{ github.token }}", R: "${{ github.repository }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          set -euo pipefail
+          D=https://github.com/$R/releases/download
+          curl -fsSL -o old.apk $D/summu-v3.0.0/Summu-v3.0.0.apk
+          curl -fsSL -o old.exe $D/pc-v10.30/Summu_PC_Setup_v10.30.exe
+          cat apk.zst.* > a.zst; cat exe.zst.* > e.zst
+          zstd -d --long=31 --patch-from=old.apk a.zst -o Summu-v3.0.1.apk
+          zstd -d --long=31 --patch-from=old.exe e.zst -o Summu_PC_Setup_v10.31.exe
+          echo "7918dfd4cc02afbb8beeb06a6afc5f865e6a1c2c64b24ae808083595d7433f98  Summu-v3.0.1.apk" | sha256sum -c
+          echo "cb16c1a11361c1275a0c6a5efeb258363454859d7791a0ac48d1043f7238cb91  Summu_PC_Setup_v10.31.exe" | sha256sum -c
+          B="Official download. Licence, demo and help: https://alamtradex.vercel.app"
+          rel() { gh release view "$1" -R $R > /dev/null 2>&1 || gh release create "$1" -R $R --target main --latest=false -t "$2" -n "$2"$'\n\n'"$B"; gh release upload "$1" "$3" -R $R --clobber; }
+          rel summu-v3.0.1 "Summu v3.0.1 (Android)" Summu-v3.0.1.apk
+          rel pc-v10.31 "Summu for Windows v10.31" Summu_PC_Setup_v10.31.exe
